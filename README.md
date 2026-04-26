@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Elegant Eats - Fine Dining Restaurant Website
+
+A responsive, five-star restaurant website built with Next.js and Tailwind CSS.
+
+## Features
+
+- **Homepage**: Hero section, featured dishes, about section
+- **Menu Page**: Comprehensive menu with appetizers, main courses, desserts, and beverages
+- **About Page**: Restaurant story, awards, and philosophy
+- **Contact Page**: Contact information and reservation form
+- **Responsive Design**: Optimized for all devices using Tailwind CSS
+- **Elegant UI**: Professional design suitable for a high-end restaurant
 
 ## Getting Started
 
-First, run the development server:
+First, ensure you have Node.js version 20 or higher installed.
+
+Then, install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the website.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Technologies Used
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- ESLint
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+├── components/
+│   └── NavBar.tsx
+├── about/
+│   └── page.tsx
+├── contact/
+│   └── page.tsx
+├── menu/
+│   └── page.tsx
+├── layout.tsx
+├── page.tsx
+└── globals.css
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project can be deployed on Vercel, Netlify, or any platform supporting Next.js.
 
-## Deploy on Vercel
+For Vercel deployment:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Note
+
+Image placeholders are used in the current version. Replace them with actual high-quality food and restaurant images for production use.
