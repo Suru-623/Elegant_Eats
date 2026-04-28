@@ -14,7 +14,9 @@
 html {
   scroll-behavior: smooth;
 }
-
+.text-gray-900 {
+background:white;
+}
 body {
   min-height: 100vh;
   background: radial-gradient(circle at top, rgba(245,197,66,0.1), transparent 32%),
